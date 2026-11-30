@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T02:21:25.550Z",
+  "updated_at": "2026-11-30T02:46:53.290Z",
   "source_name": "Air4Thai（タイ公害管理局 公式API）",
   "source_url": "https://air4thai.pcd.go.th/services/getNewAQI_JSON.php",
   "stations": [
@@ -10,10 +10,10 @@
       "area_en": "Bo Win, Si Racha, Chon buri",
       "lat": 13.054551,
       "lon": 101.098128,
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "09:00",
-      "pm25_value": 16.8,
-      "aqi": 30,
+      "pm25_value": 17.1,
+      "aqi": 31,
       "aqi_level": {
         "label": "普通",
         "labelJa": "普通"
@@ -26,10 +26,10 @@
       "area_en": "Thung Sukhla, Si Racha, Chon buri",
       "lat": 13.11923333,
       "lon": 100.91855,
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "time": "09:00",
-      "pm25_value": 17.6,
-      "aqi": 32,
+      "pm25_value": 18.2,
+      "aqi": 34,
       "aqi_level": {
         "label": "普通",
         "labelJa": "普通"
