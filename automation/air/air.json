@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:57:16.263Z",
+  "updated_at": "2027-01-02T02:04:07.491Z",
   "source_name": "Air4Thai（タイ公害管理局 公式API）",
   "source_url": "https://air4thai.pcd.go.th/services/getNewAQI_JSON.php",
   "stations": [
@@ -10,10 +10,10 @@
       "area_en": "Bo Win, Si Racha, Chon buri",
       "lat": 13.054551,
       "lon": 101.098128,
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "time": "08:00",
-      "pm25_value": 50.6,
-      "aqi": 135,
+      "pm25_value": 46,
+      "aqi": 123,
       "aqi_level": {
         "label": "健康に影響",
         "labelJa": "健康への影響あり、外出を控えめに"
@@ -26,10 +26,10 @@
       "area_en": "Thung Sukhla, Si Racha, Chon buri",
       "lat": 13.11923333,
       "lon": 100.91855,
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "time": "08:00",
-      "pm25_value": 59.4,
-      "aqi": 159,
+      "pm25_value": 56.1,
+      "aqi": 150,
       "aqi_level": {
         "label": "健康に影響",
         "labelJa": "健康への影響あり、外出を控えめに"
